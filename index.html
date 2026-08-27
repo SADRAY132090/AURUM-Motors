@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURUM Motors — Exclusive Luxury Vehicle Collection</title>
+  <meta name="description" content="Discover AURUM Motors' curated collection of the world's most prestigious automobiles. Ferrari, Lamborghini, Porsche, Bentley & more. Schedule a private viewing today.">
+  <meta name="keywords" content="luxury cars, exotic vehicles, Ferrari, Lamborghini, Porsche, Bentley, Rolls-Royce, premium automobiles, dealership">
+  <meta name="author" content="AURUM Motors">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#050508">
+
+  <!-- Favicon & PWA -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AURUM Motors — Exclusive Luxury Vehicle Collection">
+  <meta property="og:description" content="Discover our curated collection of the world's most prestigious automobiles. Schedule a private viewing today.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=85">
+  <meta property="og:site_name" content="AURUM Motors">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AURUM Motors — Exclusive Luxury Vehicle Collection">
+  <meta name="twitter:description" content="Discover our curated collection of the world's most prestigious automobiles.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=85">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "AURUM Motors",
+    "description": "Exclusive luxury vehicle dealership offering curated collections of the world's most prestigious automobiles.",
+    "url": "#",
+    "telephone": "+1-800-555-1234",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1200 Prestige Boulevard",
+      "addressLocality": "Beverly Hills",
+      "addressRegion": "CA",
+      "postalCode": "90210",
+      "addressCountry": "US"
+    },
+    "openingHours": ["Mo-Sa 09:00-19:00"],
+    "priceRange": "$$$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Skip Navigation (Accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="mainNav" role="banner">
+    <nav class="nav__inner" aria-label="Main navigation">
+      <a href="#" class="nav__logo" onclick="navigateTo('home')" aria-label="AURUM Motors — Home">
+        <svg class="nav__logo-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M20 2L38 14V26L20 38L2 26V14L20 2Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 8L32 16V24L20 32L8 24V16L20 8Z" fill="currentColor" opacity="0.15"/>
+          <text x="20" y="23" text-anchor="middle" fill="currentColor" font-size="10" font-weight="600">A</text>
+        </svg>
+        <span>AURUM</span>
+      </a>
+      <div class="nav__links" id="navLinks" role="menubar">
+        <a href="#inventory" class="nav__link" role="menuitem">Inventory</a>
+        <a href="#compare" class="nav__link" role="menuitem">Compare</a>
+        <a href="#about" class="nav__link" role="menuitem">About</a>
+        <a href="#testimonials" class="nav__link" role="menuitem">Reviews</a>
+        <a href="#contact" class="nav__link" role="menuitem">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <button class="btn btn--ghost btn--sm" onclick="openModal('inquiryModal')" aria-label="Book an appointment">Book Appointment</button>
+        <button class="nav__hamburger" id="navHamburger" onclick="toggleMobileNav()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-nav__links">
+      <a href="#inventory" class="mobile-nav__link" onclick="closeMobileNav()">Inventory</a>
+      <a href="#compare" class="mobile-nav__link" onclick="closeMobileNav()">Compare</a>
+      <a href="#about" class="mobile-nav__link" onclick="closeMobileNav()">About</a>
+      <a href="#testimonials" class="mobile-nav__link" onclick="closeMobileNav()">Reviews</a>
+      <a href="#contact" class="mobile-nav__link" onclick="closeMobileNav()">Contact</a>
+      <button class="btn btn--primary btn--lg mobile-nav__cta" onclick="closeMobileNav(); openModal('inquiryModal')">Book Appointment</button>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=90" alt="" class="hero__bg-img" id="heroBg" width="1920" height="1080">
+      <div class="hero__bg-overlay" aria-hidden="true"></div>
+      <div class="hero__bg-grain" aria-hidden="true"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge reveal-up">
+        <span class="hero__badge-dot" aria-hidden="true"></span>
+        2026 Collection Now Available
+      </div>
+      <h1 class="hero__title reveal-up" style="animation-delay:0.15s">
+        Redefine<br><em>Excellence</em>
+      </h1>
+      <p class="hero__subtitle reveal-up" style="animation-delay:0.3s">
+        A curated collection of the world's most prestigious automobiles. Every vehicle hand-selected for those who demand nothing less than extraordinary.
+      </p>
+      <div class="hero__cta reveal-up" style="animation-delay:0.45s">
+        <a href="#inventory" class="btn btn--primary btn--lg">
+          Explore Collection
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <button class="btn btn--glass btn--lg" onclick="openModal('inquiryModal')">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          Schedule Viewing
+        </button>
+      </div>
+      <div class="hero__stats reveal-up" style="animation-delay:0.6s" role="list" aria-label="Company statistics">
+        <div class="hero__stat" role="listitem">
+          <span class="hero__stat-value" data-count="250">0</span><span class="hero__stat-suffix">+</span>
+          <span class="hero__stat-label">Premium Vehicles</span>
+        </div>
+        <div class="hero__stat-divider" aria-hidden="true"></div>
+        <div class="hero__stat" role="listitem">
+          <span class="hero__stat-value" data-count="15">0</span><span class="hero__stat-suffix">+</span>
+          <span class="hero__stat-label">Years of Excellence</span>
+        </div>
+        <div class="hero__stat-divider" aria-hidden="true"></div>
+        <div class="hero__stat" role="listitem">
+          <span class="hero__stat-value" data-count="98">0</span><span class="hero__stat-suffix">%</span>
+          <span class="hero__stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span>Scroll to explore</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======================== MARQUEE ======================== -->
+  <section class="marquee-section" aria-label="Brands we carry">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Ferrari</span><span class="marquee__dot">◆</span>
+        <span>Lamborghini</span><span class="marquee__dot">◆</span>
+        <span>Porsche</span><span class="marquee__dot">◆</span>
+        <span>Bentley</span><span class="marquee__dot">◆</span>
+        <span>Rolls-Royce</span><span class="marquee__dot">◆</span>
+        <span>Aston Martin</span><span class="marquee__dot">◆</span>
+        <span>McLaren</span><span class="marquee__dot">◆</span>
+        <span>Mercedes-AMG</span><span class="marquee__dot">◆</span>
+        <span>Ferrari</span><span class="marquee__dot">◆</span>
+        <span>Lamborghini</span><span class="marquee__dot">◆</span>
+        <span>Porsche</span><span class="marquee__dot">◆</span>
+        <span>Bentley</span><span class="marquee__dot">◆</span>
+        <span>Rolls-Royce</span><span class="marquee__dot">◆</span>
+        <span>Aston Martin</span><span class="marquee__dot">◆</span>
+        <span>McLaren</span><span class="marquee__dot">◆</span>
+        <span>Mercedes-AMG</span><span class="marquee__dot">◆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== INVENTORY ======================== -->
+  <section class="section inventory" id="inventory" aria-label="Vehicle inventory">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__label">Our Collection</span>
+        <h2 class="section__title">Curated <em>Excellence</em></h2>
+        <p class="section__desc">Each vehicle has been meticulously inspected and certified to meet the highest standards of performance and luxury.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters reveal-up" id="filters" role="search" aria-label="Vehicle filters">
+        <div class="filters__bar">
+          <div class="filters__search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="text" placeholder="Search vehicles..." id="searchInput" oninput="filterVehicles()" aria-label="Search vehicles by name, brand, or type">
+          </div>
+          <div class="filters__toggles">
+            <button class="filters__toggle" id="filterToggle" onclick="toggleFilters()" aria-expanded="false" aria-controls="filterPanel">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"/></svg>
+              Filters
+              <span class="filters__count" id="filterCount" aria-label="active filters">0</span>
+            </button>
+            <div class="filters__view-toggle" role="radiogroup" aria-label="View mode">
+              <button class="filters__view-btn active" onclick="setView('grid')" data-view="grid" role="radio" aria-checked="true" aria-label="Grid view">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+              </button>
+              <button class="filters__view-btn" onclick="setView('list')" data-view="list" role="radio" aria-checked="false" aria-label="List view">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="filters__panel" id="filterPanel" role="region" aria-label="Filter options">
+          <div class="filters__group">
+            <label class="filters__label" for="filterBrand">Brand</label>
+            <select id="filterBrand" onchange="filterVehicles()">
+              <option value="">All Brands</option>
+              <option value="Ferrari">Ferrari</option>
+              <option value="Lamborghini">Lamborghini</option>
+              <option value="Porsche">Porsche</option>
+              <option value="Bentley">Bentley</option>
+              <option value="Rolls-Royce">Rolls-Royce</option>
+              <option value="Aston Martin">Aston Martin</option>
+              <option value="McLaren">McLaren</option>
+              <option value="Mercedes-AMG">Mercedes-AMG</option>
+            </select>
+          </div>
+          <div class="filters__group">
+            <label class="filters__label" for="filterPrice">Price Range</label>
+            <select id="filterPrice" onchange="filterVehicles()">
+              <option value="">Any Price</option>
+              <option value="0-200000">Under $200K</option>
+              <option value="200000-400000">$200K – $400K</option>
+              <option value="400000-700000">$400K – $700K</option>
+              <option value="700000-9999999">$700K+</option>
+            </select>
+          </div>
+          <div class="filters__group">
+            <label class="filters__label" for="filterType">Type</label>
+            <select id="filterType" onchange="filterVehicles()">
+              <option value="">All Types</option>
+              <option value="Coupe">Coupe</option>
+              <option value="Convertible">Convertible</option>
+              <option value="Sedan">Sedan</option>
+              <option value="SUV">SUV</option>
+            </select>
+          </div>
+          <div class="filters__group">
+            <label class="filters__label" for="filterYear">Year</label>
+            <select id="filterYear" onchange="filterVehicles()">
+              <option value="">Any Year</option>
+              <option value="2026">2026</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+            </select>
+          </div>
+          <div class="filters__group">
+            <label class="filters__label" for="filterFuel">Fuel Type</label>
+            <select id="filterFuel" onchange="filterVehicles()">
+              <option value="">All Fuels</option>
+              <option value="Petrol">Petrol</option>
+              <option value="Hybrid">Hybrid</option>
+              <option value="Electric">Electric</option>
+            </select>
+          </div>
+          <button class="btn btn--ghost btn--sm" onclick="resetFilters()">Clear All</button>
+        </div>
+      </div>
+
+      <!-- Results count -->
+      <div class="inventory__results reveal-up">
+        <span id="resultsCount">Showing 8 vehicles</span>
+        <div>
+          <label for="sortSelect" class="sr-only">Sort vehicles by</label>
+          <select class="inventory__sort" id="sortSelect" onchange="filterVehicles()">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="year-desc">Newest First</option>
+            <option value="name">Alphabetical</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Vehicle Grid -->
+      <div class="vehicle-grid" id="vehicleGrid" role="list" aria-label="Vehicle listings">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="inventory__empty" id="inventoryEmpty" style="display:none" role="status">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <h3>No vehicles match your criteria</h3>
+        <p>Try adjusting your filters to discover more vehicles.</p>
+        <button class="btn btn--primary" onclick="resetFilters()">Clear Filters</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== COMPARISON ======================== -->
+  <section class="section section--alt compare" id="compare" aria-label="Vehicle comparison">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__label">Side by Side</span>
+        <h2 class="section__title">Compare <em>Vehicles</em></h2>
+        <p class="section__desc">Select two vehicles to compare specifications, performance, and features in detail.</p>
+      </div>
+      <div class="compare__selector reveal-up">
+        <div class="compare__pick">
+          <label class="filters__label" for="compareA">Vehicle 1</label>
+          <select id="compareA" onchange="updateComparison()">
+            <option value="">Select vehicle...</option>
+          </select>
+        </div>
+        <div class="compare__vs" aria-hidden="true">
+          <span>VS</span>
+        </div>
+        <div class="compare__pick">
+          <label class="filters__label" for="compareB">Vehicle 2</label>
+          <select id="compareB" onchange="updateComparison()">
+            <option value="">Select vehicle...</option>
+          </select>
+        </div>
+      </div>
+      <div class="compare__table reveal-up" id="compareTable" style="display:none" role="region" aria-label="Comparison results" aria-live="polite">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Specification</th>
+              <th scope="col" id="compareNameA"></th>
+              <th scope="col" id="compareNameB"></th>
+            </tr>
+          </thead>
+          <tbody id="compareBody"></tbody>
+        </table>
+      </div>
+      <div class="compare__placeholder reveal-up" id="comparePlaceholder">
+        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.2" aria-hidden="true">
+          <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>
+        </svg>
+        <p>Select two vehicles above to see a detailed comparison</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ABOUT ======================== -->
+  <section class="section about" id="about" aria-label="About AURUM Motors">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__images reveal-left">
+          <div class="about__img about__img--main">
+            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=800&q=85" alt="AURUM Motors showroom with luxury vehicles on display" loading="lazy" width="800" height="600">
+          </div>
+          <div class="about__img about__img--accent">
+            <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=500&q=85" alt="Close-up of luxury car craftsmanship detail" loading="lazy" width="500" height="375">
+          </div>
+          <div class="about__experience-badge" aria-label="15 years of excellence">
+            <span class="about__exp-number">15</span>
+            <span class="about__exp-text">Years of<br>Excellence</span>
+          </div>
+        </div>
+        <div class="about__content reveal-right">
+          <span class="section__label">Our Story</span>
+          <h2 class="section__title" style="text-align:left">Crafting Extraordinary <em>Experiences</em></h2>
+          <p class="about__text">
+            Founded in 2011, AURUM Motors was born from a singular passion: to connect discerning individuals with the world's most remarkable automobiles. What began as a boutique showroom has evolved into one of the most respected luxury automotive dealerships in North America.
+          </p>
+          <p class="about__text">
+            Every vehicle in our collection undergoes a rigorous 200-point inspection, ensuring that each car meets our exacting standards of quality, performance, and beauty. We don't just sell cars — we curate automotive masterpieces.
+          </p>
+          <div class="about__features">
+            <div class="about__feature">
+              <div class="about__feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4>Certified Pre-Owned</h4>
+                <p>200-point inspection on every vehicle</p>
+              </div>
+            </div>
+            <div class="about__feature">
+              <div class="about__feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <h4>Concierge Service</h4>
+                <p>Personal advisor from inquiry to delivery</p>
+              </div>
+            </div>
+            <div class="about__feature">
+              <div class="about__feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <h4>Global Sourcing</h4>
+                <p>Vehicles sourced from 30+ countries</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TESTIMONIALS ======================== -->
+  <section class="section section--alt testimonials" id="testimonials" aria-label="Client testimonials">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__label">Testimonials</span>
+        <h2 class="section__title">What Our Clients <em>Say</em></h2>
+      </div>
+      <div class="testimonials__slider" id="testimonialSlider" aria-roledescription="carousel" aria-label="Client testimonials">
+        <div class="testimonials__track" id="testimonialTrack">
+          <!-- Populated by JS -->
+        </div>
+        <div class="testimonials__controls">
+          <button class="testimonials__btn" onclick="prevTestimonial()" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </button>
+          <div class="testimonials__dots" id="testimonialDots" role="tablist" aria-label="Testimonial navigation"></div>
+          <button class="testimonials__btn" onclick="nextTestimonial()" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CTA BANNER ======================== -->
+  <section class="cta-banner" aria-label="Call to action">
+    <div class="cta-banner__bg">
+      <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1920&q=85" alt="" loading="lazy" width="1920" height="1080">
+      <div class="cta-banner__overlay" aria-hidden="true"></div>
+    </div>
+    <div class="container">
+      <div class="cta-banner__content reveal-up">
+        <h2>Ready to Experience <em>Luxury?</em></h2>
+        <p>Visit our showroom or schedule a private viewing. Your dream car awaits.</p>
+        <div class="cta-banner__actions">
+          <a href="#contact" class="btn btn--primary btn--lg">Get in Touch</a>
+          <a href="tel:+18005551234" class="btn btn--glass btn--lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Call Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT ======================== -->
+  <section class="section contact" id="contact" aria-label="Contact us">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__label">Contact</span>
+        <h2 class="section__title">Get in <em>Touch</em></h2>
+        <p class="section__desc">Whether you're ready to purchase or simply exploring, our team is here to assist you.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info reveal-left">
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h4>Visit Our Showroom</h4>
+            <p>1200 Prestige Boulevard<br>Beverly Hills, CA 90210</p>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <h4>Call Us</h4>
+            <p><a href="tel:+18005551234">+1 (800) 555-1234</a><br>Mon – Sat: 9AM – 7PM</p>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <h4>Email</h4>
+            <p><a href="mailto:concierge@aurumotors.com">concierge@aurumotors.com</a><br><a href="mailto:sales@aurumotors.com">sales@aurumotors.com</a></p>
+          </div>
+        </div>
+        <div class="contact__form-wrapper reveal-right">
+          <form class="contact__form" id="contactForm" onsubmit="handleContactSubmit(event)" novalidate>
+            <h3>Send Us an Inquiry</h3>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="contactFirstName">First Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contactFirstName" placeholder="John" required autocomplete="given-name">
+              </div>
+              <div class="form__group">
+                <label for="contactLastName">Last Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contactLastName" placeholder="Doe" required autocomplete="family-name">
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="contactEmail">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="contactEmail" placeholder="john@example.com" required autocomplete="email">
+            </div>
+            <div class="form__group">
+              <label for="contactPhone">Phone Number</label>
+              <input type="tel" id="contactPhone" placeholder="+1 (555) 000-0000" autocomplete="tel">
+            </div>
+            <div class="form__group">
+              <label for="contactVehicle">Vehicle of Interest</label>
+              <select id="contactVehicle">
+                <option value="">Select a vehicle...</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" placeholder="Tell us about your dream car..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--full">
+              Send Inquiry
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo" onclick="navigateTo('home')" aria-label="AURUM Motors — Home">
+            <svg class="nav__logo-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2L38 14V26L20 38L2 26V14L20 2Z" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 8L32 16V24L20 32L8 24V16L20 8Z" fill="currentColor" opacity="0.15"/>
+              <text x="20" y="23" text-anchor="middle" fill="currentColor" font-size="10" font-weight="600">A</text>
+            </svg>
+            <span>AURUM</span>
+          </a>
+          <p>The world's most exclusive collection of luxury automobiles. Where dreams become reality.</p>
+          <div class="footer__social" role="list" aria-label="Social media links">
+            <a href="#" aria-label="Follow us on Instagram" role="listitem">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Follow us on X (Twitter)" role="listitem">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+            <a href="#" aria-label="Subscribe on YouTube" role="listitem">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+            <a href="#" aria-label="Connect on LinkedIn" role="listitem">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <a href="#inventory">Browse Inventory</a>
+          <a href="#compare">Compare Vehicles</a>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer__links">
+          <h4>Services</h4>
+          <a href="#contact">Financing</a>
+          <a href="#contact">Trade-In</a>
+          <a href="#contact">Concierge Delivery</a>
+          <a href="#contact">Extended Warranty</a>
+        </div>
+        <div class="footer__links">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 AURUM Motors. All rights reserved.</p>
+        <p>Crafted with precision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== VEHICLE DETAIL MODAL ======================== -->
+  <div class="modal" id="vehicleModal" role="dialog" aria-modal="true" aria-label="Vehicle details" aria-hidden="true">
+    <div class="modal__backdrop" onclick="closeVehicleModal()"></div>
+    <div class="modal__content modal__content--lg">
+      <button class="modal__close" onclick="closeVehicleModal()" aria-label="Close vehicle details">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="vehicle-detail" id="vehicleDetail">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== INQUIRY MODAL ======================== -->
+  <div class="modal" id="inquiryModal" role="dialog" aria-modal="true" aria-label="Schedule appointment" aria-hidden="true">
+    <div class="modal__backdrop" onclick="closeModal('inquiryModal')"></div>
+    <div class="modal__content">
+      <button class="modal__close" onclick="closeModal('inquiryModal')" aria-label="Close appointment form">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="inquiry-form">
+        <h3>Schedule a Private Viewing</h3>
+        <p>Experience our collection in person with a personalized tour.</p>
+        <form onsubmit="handleInquirySubmit(event)" novalidate>
+          <div class="form__group">
+            <label for="inquiryName">Full Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="inquiryName" placeholder="Your full name" required autocomplete="name">
+          </div>
+          <div class="form__group">
+            <label for="inquiryEmail">Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="inquiryEmail" placeholder="your@email.com" required autocomplete="email">
+          </div>
+          <div class="form__group">
+            <label for="inquiryDate">Preferred Date <span aria-hidden="true">*</span></label>
+            <input type="date" id="inquiryDate" required>
+          </div>
+          <div class="form__group">
+            <label for="inquiryNotes">Notes</label>
+            <textarea id="inquiryNotes" placeholder="Any specific vehicles you're interested in?" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full">Request Appointment</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== SUCCESS TOAST ======================== -->
+  <div class="toast" id="successToast" role="alert" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+    <span id="toastMessage">Message sent successfully!</span>
+  </div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>
